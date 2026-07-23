@@ -3,7 +3,7 @@
 mkdir -p /logs/verifier
 
 # pytest is baked into the environment image (environment/Dockerfile).
-pytest /tests/test_outputs.py -rA --json-ctrf /logs/verifier/ctrf.json
+pytest /tests/test_outputs.py -rA --ctrf /logs/verifier/ctrf.json
 RESULT=$?
 
 if [ $RESULT -eq 0 ]; then
